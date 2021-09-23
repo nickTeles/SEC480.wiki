@@ -4,3 +4,4 @@
 | super7 | CYBER.LOCAL | 192.168.3.126 |
 | 480-fw7 | CYBER.LOCAL 480-WAN | 192.168.3.47 10.0.17.2 |
 | xubuntu-wan | 480-WAN | 10.0.17.100 |
+| vsphere | 480-WAN | 10.0.17.3 |
