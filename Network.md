@@ -5,3 +5,5 @@
 | 480-fw7 | CYBER.LOCAL 480-WAN | 192.168.3.47 10.0.17.2 |
 | xubuntu-wan | 480-WAN | 10.0.17.100 |
 | vsphere | 480-WAN | 10.0.17.3 |
+
+[Network Map](https://drive.google.com/file/d/1otGKUp_tbdXpdyHsmlpmmklndKRtFHUZ/view?usp=sharing)
