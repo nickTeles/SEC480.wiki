@@ -4,6 +4,29 @@ Installed ADDS, DNS, DHCP
 
 For AD, I created a forest called nicholas.local on the local server (ad01) and left the rest default and set it to be a ADDS server
 
+Commands:
+
+install-windowsfeature AD-Domain-Services
+
+Import-Module ADDSDeployment
+
+Install-ADDSForest
+-CreateDnsDelegation:$false
+-DatabasePath “C:\Windows\NTDS”
+-DomainMode “Win2016”
+-DomainName “yourdomain.com”
+-DomainNetbiosName “YOURDOMAIN”
+-ForestMode “Win2016”
+-InstallDns:$true
+-LogPath “C:\Windows\NTDS”
+-NoRebootOnCompletion:$false
+-SysvolPath “C:\Windows\SYSVOL”
+-Force:$true
+
+install-windowsfeature DNS
+
+install-windowsfeature DHCP
+
 Configured DHCP to use a zone of 10.0.17.101 - 10.0.17.150
 
 Configured A and PTR Records for dc1, vyos, and vcenter.nicholas.local
