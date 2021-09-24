@@ -5,3 +5,5 @@ Started by configuring the supermicro.  I logged into it and went to the tab for
 [Proof Video](https://drive.google.com/file/d/1Gxu90dcDzFRXFrC6XMuXw7vlA2s1r_tp/view?usp=sharing)
 
 [Vyos Config](https://github.com/nickTeles/SEC480/issues/1)
+
+[xubuntu Config](https://github.com/nickTeles/SEC480/issues/2)
