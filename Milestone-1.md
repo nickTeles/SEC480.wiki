@@ -18,14 +18,6 @@ I then went to storage and on the 1TB drive, created a new folder and loaded in 
 
 I then installed VyOS and setup the IP Address, nat, and dns on it. 
 
-# Xubuntu 
-
-Once that was done, I install xubuntu and installed the updates.  
-
-I then changed the network adapter to SEC480-WAN and created a normal user and sudo user.  
-
-Finally, I used nmtui to connect to the SEC480-WAN network and I was able to browse the internet.
-
 nat
 
 ![](https://user-images.githubusercontent.com/54775517/134712687-8386c508-fa3f-4e5f-8d20-7906aadf9cec.PNG)
@@ -37,6 +29,16 @@ static route
 Vyos IP
 
 ![](https://user-images.githubusercontent.com/54775517/134713068-b5cf3343-d87c-4e13-a144-4d7db1584bc0.PNG)
+
+
+# Xubuntu 
+
+Once that was done, I install xubuntu and installed the updates.  
+
+I then changed the network adapter to SEC480-WAN and created a normal user and sudo user.  
+
+Finally, I used nmtui to connect to the SEC480-WAN network and I was able to browse the internet.
+
 
 Xubuntu IP Address Information
 
