@@ -1,4 +1,8 @@
-Nick Teles' SEC-480 Tech Journal
+**Nick Teles' SEC-480 Tech Journal**
+
+Class Journals
+***
+
 
 [Milestone 1](https://github.com/nickTeles/SEC480/wiki/Milestone-1)
 
