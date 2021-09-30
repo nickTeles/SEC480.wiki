@@ -30,7 +30,7 @@ install Infistructure Server and not just minimal installation
 
 After installation, run `yum update`
 
-Then run sys-unconfig which will prep the system and shut it down so the user can snapshot it
+Then run `sys-unconfig` which will prep the system and shut it down so the user can snapshot it
 
 On xubuntu-wan,
 
