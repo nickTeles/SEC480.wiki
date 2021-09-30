@@ -1,3 +1,5 @@
+# SuperMicro Configuration
+
 Started by configuring the supermicro.  
 
 I logged into it and went to the tab for virtual cdROM.  
@@ -12,7 +14,11 @@ Once I got passed that, I installed ESXi onto the 500GB ssd then went to the ip 
 
 I then went to storage and on the 1TB drive, created a new folder and loaded in all of the ISO files I would need.  
 
-I then installed VyOS and setup the IP Address, nat, and dns on it.  
+# VyOS
+
+I then installed VyOS and setup the IP Address, nat, and dns on it. 
+
+# Xubuntu 
 
 Once that was done, I install xubuntu and installed the updates.  
 
