@@ -2,4 +2,6 @@ Welcome to the SEC480 wiki!
 
 [Milestone 1](https://github.com/nickTeles/SEC480/wiki/Milestone-1)
 
+[Milestone 4](https://github.com/nickTeles/SEC480/wiki/Milestone-4)
+
 [Network](https://github.com/nickTeles/SEC480/wiki/Network)
