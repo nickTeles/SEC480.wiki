@@ -1,8 +1,12 @@
+# Join AD in vSphere
+
 In Vcenter, Menu > Administration > Single Sign On > Configuration > Active Directory Domain > Join AD
 
 Put in credentials and use default information
 
 Then reboot
+
+# Login Using Domain Credentials
 
 Login and go to Menu > Administration > Single Sign On > Configuration > Identity Sources > Add Identity Source
 
@@ -16,6 +20,8 @@ Log out and try to log back in to see if it worked
 
 ![](https://user-images.githubusercontent.com/54775517/135371685-d42094f8-7cbb-41c1-a73e-caf3b9a66443.PNG)
 
+# Licensing
+
 To License vSphere:
 
 Right click on the vcenter host in host view and choose Assign License
@@ -23,6 +29,8 @@ Right click on the vcenter host in host view and choose Assign License
 Go to New License and add the details needed and hit ok
 
 To license the ESXi server, same idea.  Work down the higherarchy until you see the ESXi server and hit Assign License and put the details in.
+
+# Centos7 Config for Base snapshot
 
 Install and configure Centos7:
 
@@ -33,6 +41,8 @@ install Infistructure Server and not just minimal installation
 After installation, run `yum update`
 
 Then run `sys-unconfig` which will prep the system and shut it down so the user can snapshot it
+
+# Xubuntu Setup to Manually Create a Linked Clone
 
 On xubuntu-wan,
 
