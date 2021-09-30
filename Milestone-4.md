@@ -57,3 +57,7 @@ Creating Fog:
 `$newvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN -Confirm:$false`
 
 `$newvm | Start-VM`
+
+[Proof Video](https://drive.google.com/file/d/1aKtM0PTEmEgWTrUnWaA1M-rJf6SHmBwd/view?usp=sharing)
+
+[Walkthrough](https://drive.google.com/file/d/17e-QtyrnjvS6snz4SKvJZoned0jkJk0w/view?usp=sharing)
