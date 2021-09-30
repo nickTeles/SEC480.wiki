@@ -1,4 +1,4 @@
-Welcome to the SEC480 wiki!
+Nick Teles' SEC-480 Tech Journal
 
 [Milestone 1](https://github.com/nickTeles/SEC480/wiki/Milestone-1)
 
