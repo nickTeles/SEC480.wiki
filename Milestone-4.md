@@ -14,6 +14,8 @@ Change domain to the domain you added (nicholas.local in my case) and search for
 
 Log out and try to log back in to see if it worked
 
+[vSphere AD Login Screenshot](https://github.com/nickTeles/SEC480/issues/4)
+
 To License vSphere:
 
 Right click on the vcenter host in host view and choose Assign License
