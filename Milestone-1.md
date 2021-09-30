@@ -18,6 +18,16 @@ I then went to storage and on the 1TB drive, created a new folder and loaded in 
 
 I then installed VyOS and setup the IP Address, nat, and dns on it. 
 
+`set nat source rule 10 outbound-interface eth0`
+`set nat source rule 10 source address 10.0.17.0/24`
+`set nat source rule 10 translation address masquerade`
+
+`set protocol static route 0.0.0.0/0 next-hop 192.168.3.250`
+
+`delete interfaces ethernet eth0 address dhcp`
+`set interfaces ethernet eth0 address 192.168.3.47/24`
+`set interfaces ethernet eth1 address 10.0.17.2/24`
+
 nat
 
 ![](https://user-images.githubusercontent.com/54775517/134712687-8386c508-fa3f-4e5f-8d20-7906aadf9cec.PNG)
