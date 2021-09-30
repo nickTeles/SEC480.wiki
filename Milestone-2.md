@@ -29,10 +29,14 @@ install-windowsfeature DHCP
 
 Configured DHCP to use a zone of 10.0.17.101 - 10.0.17.150
 
+![](https://user-images.githubusercontent.com/54775517/134714142-fd82f271-f92d-42cf-8ed6-48fa87931748.png)
+
 Configured A and PTR Records for dc1, vyos, and vcenter.nicholas.local
+
+![](https://user-images.githubusercontent.com/54775517/134714032-5e8e7b83-9446-48e7-b4a2-4ee356950ed1.png)
+
+![](https://user-images.githubusercontent.com/54775517/134714080-641d572d-d2a5-4892-8258-db61c3662aab.png)
 
 Installed Remmira on xubuntu-wan and put in my credentials, domain, and the dc1 ip address
 
 [Video](https://drive.google.com/file/d/1BDkWVYWT4U2HNZDzJEjQsY9y48zBN_CW/view?usp=sharing)
-
-[AD01 Config](https://github.com/nickTeles/SEC480/issues/3)
