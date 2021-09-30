@@ -45,17 +45,11 @@ Run Get-Module VMware.PowerCLI to make sure it installed
 Creating Fog:
 
 `$base_vm = Get-VM -Name Centos7.2009.base`
-
 `$snapshot = Get-Snapshot -VM $base_vm -Name "Base"`
-
 `$vmhost = Get-VMHost -Name 192.168.3.126`
-
 `$dstore = Get-DataStore datastore2-super7`
-
 `$newvm = New-VM -Name "fog" -VM $base_vm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore`
-
 `$newvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN -Confirm:$false`
-
 `$newvm | Start-VM`
 
 [Proof Video](https://drive.google.com/file/d/1aKtM0PTEmEgWTrUnWaA1M-rJf6SHmBwd/view?usp=sharing)
