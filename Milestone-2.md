@@ -28,7 +28,7 @@ Create a Base snapshot
 
 
 
-Installed ADDS, DNS, DHCP
+# Installed ADDS, DNS, DHCP
 
 For AD, I created a forest called nicholas.local on the local server (ad01) and left the rest default and set it to be a ADDS server
 
