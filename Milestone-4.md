@@ -1,0 +1,57 @@
+In Vcenter, Menu > Administration > Single Sign On > Configuration > Active Directory Domain > Join AD
+
+Put in credentials and use default information
+
+Then reboot
+
+Login and go to Menu > Administration > Single Sign On > Configuration > Identity Sources > Add Identity Source
+
+Default options are fine as long as the correct domain is there
+
+Then go to Menu > Administration > Single Sign On > Users and Groups > Groups > Administrators > Add Members
+
+Change domain to the domain you added (nicholas.local in my case) and search for the domain admin group and add that then hit save
+
+Log out and try to log back in to see if it worked
+
+To License vSphere:
+
+Right click on the vcenter host in host view and choose Assign License
+
+Go to New License and add the details needed and hit ok
+
+To license the ESXi server, same idea.  Work down the higherarchy until you see the ESXi server and hit Assign License and put the details in.
+
+Install and configure Centos7:
+
+Run the installer
+
+install Infistructure Server and not just minimal installation
+
+After installation, run `yum update`
+
+Then run sys-unconfig which will prep the system and shut it down so the user can snapshot it
+
+On xubuntu-wan,
+
+Run `snap install powershell --classic` to install powershell and `pwsh`to run it
+
+In powershell, run `Install-Module VMware.PowerCLI -Scope CurrentUser` to install PowerCLI
+
+Run Get-Module VMware.PowerCLI to make sure it installed
+
+Creating Fog:
+
+`$base_vm = Get-VM -Name Centos7.2009.base`
+
+`$snapshot = Get-Snapshot -VM $base_vm -Name "Base"`
+
+`$vmhost = Get-VMHost -Name 192.168.3.126`
+
+`$dstore = Get-DataStore datastore2-super7`
+
+`$newvm = New-VM -Name "fog" -VM $base_vm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore`
+
+`$newvm | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName 480-WAN -Confirm:$false`
+
+`$newvm | Start-VM`
