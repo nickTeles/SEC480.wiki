@@ -54,6 +54,8 @@ the rules are under DHCP > dc1 > IPv4 > scope options
 
 # Using Fog with Xubuntu
 
+## Setting up for Fog
+
 `#vserver="vcenter.nicholas.local.nicholas.local"`
 
 `Connect-VIServer($vserver)`
@@ -78,3 +80,40 @@ the rules are under DHCP > dc1 > IPv4 > scope options
 
 `$linkedvm | Remove-VM`
 
+After doing the same commands to create a linked clone off the clone made before but calling it xubuntu-capture-target, log into fog, go to images > create new image and call it xubuntu-20.04 change it to linux and change the storage to single disk (not resizable) (2) and hit create
+
+## Setting up Fog to Capture and Deploy
+
+Boot the xubuntu-capture-target after forcing it into the bios in the VM settings
+
+Change the boot order to make it boot to network first
+
+Save and Exit
+
+When fog boots, choose quick registration and inventory 
+
+when done shut it down before it boots to the hard disk
+
+xubuntu-capture-target fog capture
+
+![](https://user-images.githubusercontent.com/54775517/136294440-6b9e2e34-dc20-4e9e-a584-fc540f54593b.png)
+
+xubuntu-20.04 fog image proof
+
+![](https://user-images.githubusercontent.com/54775517/136294650-bf829c83-17db-46a0-a23f-4b2969a59ca1.png)
+
+fog deployment of xubuntu
+
+![](https://user-images.githubusercontent.com/54775517/136295103-001a0907-2e63-4acb-a217-1c34f81fd916.png)
+
+## Configuration of another OS in Fog
+
+Same steps Apply as before
+
+![](https://user-images.githubusercontent.com/54775517/136297322-92f28169-fdbf-49ff-9918-b63292603ff8.png)
+
+![](https://user-images.githubusercontent.com/54775517/136297290-d4e7e6cc-46f6-4b18-adf1-ca4f62f3ee16.png)
+
+![](https://user-images.githubusercontent.com/54775517/136297528-f30d2425-8deb-47d4-9046-3ee7639409e8.png)
+
+![](https://user-images.githubusercontent.com/54775517/136297999-7748772f-d6c6-4227-a999-cbf4b623f926.png)
