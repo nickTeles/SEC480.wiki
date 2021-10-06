@@ -48,3 +48,19 @@ Deliverable 1: Dashboard with DNS name in URL
 
 ![](https://user-images.githubusercontent.com/54775517/136280639-2b83737f-9927-44b1-b2c7-9717bfe0c333.png)
 
+on AD01, add DHCP rules 66 and 67 and put the information from the fog screen pictured above in for the values
+
+the rules are under DHCP > dc1 > IPv4 > scope options
+
+# Using Fog with Xubuntu
+
+`#vserver="vcenter.nicholas.local.nicholas.local"`
+
+`Connect-VIServer($vserver)`
+
+`Get-VM` to check the connection after putting in credentials.  Should come back with all the VMs on the server
+
+`$vm=Get-VM -Name xubuntu-wan`
+
+
+
