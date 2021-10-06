@@ -26,6 +26,10 @@ then run `mount -a` to mount it
 
 editing the fstab file allows the partition to always be mounted to the /images directory on every boot
 
+disable seLinux by using `nano /etc/selinux/config`
+
+change selinux=enforcing to selinux=disabled
+
 install git using `yum install git`
 
 then run `git clone https://github.com/FOGProject/fogproject.git` to clone the repository
@@ -56,7 +60,7 @@ the rules are under DHCP > dc1 > IPv4 > scope options
 
 ## Setting up for Fog
 
-`#vserver="vcenter.nicholas.local.nicholas.local"`
+`$vserver="vcenter.nicholas.local.nicholas.local"`
 
 `Connect-VIServer($vserver)`
 
@@ -111,8 +115,6 @@ fog deployment of xubuntu
 Same steps Apply as before
 
 ![](https://user-images.githubusercontent.com/54775517/136297322-92f28169-fdbf-49ff-9918-b63292603ff8.png)
-
-![](https://user-images.githubusercontent.com/54775517/136297290-d4e7e6cc-46f6-4b18-adf1-ca4f62f3ee16.png)
 
 ![](https://user-images.githubusercontent.com/54775517/136297528-f30d2425-8deb-47d4-9046-3ee7639409e8.png)
 
