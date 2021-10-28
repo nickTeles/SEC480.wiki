@@ -7,3 +7,5 @@ Creating the new network was challenging to me.  I did not realize that in the d
 `set service ssh listen-address 0.0.0.0`
 
 Everything else to configure it was through Ansible.
+
+[Video Proof](https://drive.google.com/file/d/17z_SFKYJ9a_9-JN3RFLx4exW_FbTMexy/view?usp=sharing)
