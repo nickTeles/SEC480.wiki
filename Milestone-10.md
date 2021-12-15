@@ -23,3 +23,7 @@ To get ssh working:
 `Start-Service sshd`
 
 Ran the script for creating a forest but had to configure parts manually still since the script seemed not to work completely
+
+# Video
+
+[Video](https://drive.google.com/file/d/1BcH7c-Kp88_44Ow4JyF-qR0gyL2z5x0n/view?usp=sharing)
