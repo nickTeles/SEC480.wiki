@@ -55,3 +55,7 @@ run the domain-joiner.yaml
 windows-remote-access.yaml was hard to create but I was able to create it.  For the script, look at the script in the repo
 
 Same is true with the script to install software.  I ended up finding that I could use chocolatey to install software and used that
+
+# Video
+
+[Video](https://drive.google.com/file/d/1K53su0xjSScPTm1lCGF4C61a_Uisbw-k/view?usp=sharing)
