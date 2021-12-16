@@ -9,4 +9,4 @@ the BLUE7-LAN network for some reason was not working so I put the centos machin
 
 # Video
 
-[Video](https://drive.google.com/file/d/1cDhNBbUrn_e7ivBF6xTPZBxYbZSsEdbC/view?usp=sharing)
+[Video](https://drive.google.com/file/d/1_eQuSu8iOA9TSPX8b748w621zWD9QXxd/view?usp=sharing)
