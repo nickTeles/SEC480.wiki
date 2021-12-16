@@ -24,6 +24,8 @@ To get ssh working:
 
 Ran the script for creating a forest but had to configure parts manually still since the script seemed not to work completely
 
+Talked with Devin in class.  Since the lab was not formatted the best, I missed the creating OU portion but he said he would count it as long as I did it manually.
+
 # Video
 
 [Video](https://drive.google.com/file/d/1BcH7c-Kp88_44Ow4JyF-qR0gyL2z5x0n/view?usp=sharing)
